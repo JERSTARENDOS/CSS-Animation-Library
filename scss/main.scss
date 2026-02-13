@@ -1,0 +1,51 @@
+// ============================================
+// CSS Animation Library - Main Entry Point
+// ============================================
+// Import all animation-related SCSS files
+
+@import 'variables';
+@import 'animations';
+@import 'utilities';
+
+// ============================================
+// Global Reset & Base Styles
+// ============================================
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: $light-color;
+  color: $dark-color;
+}
+
+// ============================================
+// Will-change Performance Optimization
+// ============================================
+// Use these classes to optimize specific animations
+
+.will-animate-transform {
+  will-change: transform;
+}
+
+.will-animate-opacity {
+  will-change: opacity;
+}
+
+.will-animate-all {
+  will-change: transform, opacity;
+}
+
+.gpu-accelerate {
+  will-change: transform;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+}

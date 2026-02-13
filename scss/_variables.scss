@@ -1,0 +1,58 @@
+// ============================================
+// CSS Animation Library - Variables
+// ============================================
+// Customize these variables to match your design
+
+// Timing Functions
+$ease-linear: linear;
+$ease-ease: ease;
+$ease-ease-in: ease-in;
+$ease-ease-out: ease-out;
+$ease-ease-in-out: ease-in-out;
+$ease-custom: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+// Default Animation Durations
+$duration-xs: 300ms;
+$duration-sm: 500ms;
+$duration-md: 800ms;
+$duration-lg: 1200ms;
+$duration-xl: 1500ms;
+
+// Default Animation Delays
+$delay-xs: 100ms;
+$delay-sm: 200ms;
+$delay-md: 400ms;
+$delay-lg: 600ms;
+
+// Direction
+$direction-normal: normal;
+$direction-reverse: reverse;
+$direction-alternate: alternate;
+$direction-alternate-reverse: alternate-reverse;
+
+// Fill Mode
+$fill-none: none;
+$fill-forwards: forwards;
+$fill-backwards: backwards;
+$fill-both: both;
+
+// Iteration Count
+$iteration-once: 1;
+$iteration-infinite: infinite;
+
+// Color Variables (for color-based animations)
+$primary-color: #3498db;
+$secondary-color: #2ecc71;
+$accent-color: #e74c3c;
+$light-color: #ecf0f1;
+$dark-color: #2c3e50;
+
+// Spacing
+$spacing-unit: 1rem;
+
+// Transform Origin
+$origin-center: center;
+$origin-top-left: top left;
+$origin-top-right: top right;
+$origin-bottom-left: bottom left;
+$origin-bottom-right: bottom right;

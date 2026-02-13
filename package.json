@@ -1,0 +1,50 @@
+{
+  "name": "css-animation-library",
+  "version": "1.0.0",
+  "description": "A lightweight, highly customizable collection of smooth, performant CSS animations. Ready to use in any project with zero dependencies.",
+  "main": "css/main.css",
+  "style": "css/main.css",
+  "sass": "scss/main.scss",
+  "scripts": {
+    "watch": "sass --watch scss:css",
+    "build": "sass scss/main.scss css/main.css",
+    "build:minify": "sass --style=compressed scss/main.scss css/main.min.css",
+    "dev": "sass --watch scss:css --style=expanded"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/css-animation-library.git"
+  },
+  "keywords": [
+    "css",
+    "animations",
+    "css-animations",
+    "motion",
+    "smooth",
+    "performant",
+    "lightweight",
+    "sass",
+    "scss",
+    "keyframes",
+    "transitions",
+    "ui",
+    "ux"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/css-animation-library/issues"
+  },
+  "homepage": "https://github.com/yourusername/css-animation-library#readme",
+  "devDependencies": {
+    "sass": "^1.69.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

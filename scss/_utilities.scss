@@ -1,0 +1,370 @@
+// ============================================
+// CSS Animation Library - Utility Classes
+// ============================================
+
+// ==================== ANIMATION DURATION UTILITIES ====================
+.animate-duration-xs {
+  animation-duration: $duration-xs;
+}
+
+.animate-duration-sm {
+  animation-duration: $duration-sm;
+}
+
+.animate-duration-md {
+  animation-duration: $duration-md;
+}
+
+.animate-duration-lg {
+  animation-duration: $duration-lg;
+}
+
+.animate-duration-xl {
+  animation-duration: $duration-xl;
+}
+
+// ==================== ANIMATION DELAY UTILITIES ====================
+.animate-delay-xs {
+  animation-delay: $delay-xs;
+}
+
+.animate-delay-sm {
+  animation-delay: $delay-sm;
+}
+
+.animate-delay-md {
+  animation-delay: $delay-md;
+}
+
+.animate-delay-lg {
+  animation-delay: $delay-lg;
+}
+
+// ==================== ANIMATION ITERATION UTILITIES ====================
+.animate-once {
+  animation-iteration-count: $iteration-once;
+}
+
+.animate-infinite {
+  animation-iteration-count: $iteration-infinite;
+}
+
+// ==================== ANIMATION FILL MODE UTILITIES ====================
+.animate-fill-forwards {
+  animation-fill-mode: $fill-forwards;
+}
+
+.animate-fill-backwards {
+  animation-fill-mode: $fill-backwards;
+}
+
+.animate-fill-both {
+  animation-fill-mode: $fill-both;
+}
+
+// ==================== ANIMATION DIRECTION UTILITIES ====================
+.animate-forward {
+  animation-direction: $direction-normal;
+}
+
+.animate-reverse {
+  animation-direction: $direction-reverse;
+}
+
+.animate-alternate {
+  animation-direction: $direction-alternate;
+}
+
+// ==================== ANIMATION TIMING FUNCTION UTILITIES ====================
+.animate-linear {
+  animation-timing-function: $ease-linear;
+}
+
+.animate-ease {
+  animation-timing-function: $ease-ease;
+}
+
+.animate-ease-in {
+  animation-timing-function: $ease-ease-in;
+}
+
+.animate-ease-out {
+  animation-timing-function: $ease-ease-out;
+}
+
+.animate-ease-in-out {
+  animation-timing-function: $ease-ease-in-out;
+}
+
+// ==================== FADE IN ANIMATIONS ====================
+.animate-fadeIn {
+  animation: fadeIn $duration-md $ease-ease-in-out;
+}
+
+.animate-fadeOut {
+  animation: fadeOut $duration-md $ease-ease-in-out;
+}
+
+.animate-fadeInDown {
+  animation: fadeInDown $duration-md $ease-ease-out;
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp $duration-md $ease-ease-out;
+}
+
+.animate-fadeInLeft {
+  animation: fadeInLeft $duration-md $ease-ease-out;
+}
+
+.animate-fadeInRight {
+  animation: fadeInRight $duration-md $ease-ease-out;
+}
+
+.animate-fadeOutDown {
+  animation: fadeOutDown $duration-md $ease-ease-in;
+}
+
+.animate-fadeOutUp {
+  animation: fadeOutUp $duration-md $ease-ease-in;
+}
+
+.animate-fadeOutLeft {
+  animation: fadeOutLeft $duration-md $ease-ease-in;
+}
+
+.animate-fadeOutRight {
+  animation: fadeOutRight $duration-md $ease-ease-in;
+}
+
+// ==================== BOUNCE ANIMATIONS ====================
+.animate-bounce {
+  animation: bounce $duration-md $ease-linear infinite;
+}
+
+.animate-bounceIn {
+  animation: bounceIn $duration-md $ease-custom;
+}
+
+.animate-bounceInDown {
+  animation: bounceInDown $duration-md $ease-custom;
+}
+
+.animate-bounceInUp {
+  animation: bounceInUp $duration-md $ease-custom;
+}
+
+.animate-bounceOut {
+  animation: bounceOut $duration-md $ease-custom;
+}
+
+// ==================== SLIDE ANIMATIONS ====================
+.animate-slideInLeft {
+  animation: slideInLeft $duration-md $ease-ease-out;
+}
+
+.animate-slideInRight {
+  animation: slideInRight $duration-md $ease-ease-out;
+}
+
+.animate-slideInUp {
+  animation: slideInUp $duration-md $ease-ease-out;
+}
+
+.animate-slideInDown {
+  animation: slideInDown $duration-md $ease-ease-out;
+}
+
+.animate-slideOutLeft {
+  animation: slideOutLeft $duration-md $ease-ease-in;
+}
+
+.animate-slideOutRight {
+  animation: slideOutRight $duration-md $ease-ease-in;
+}
+
+.animate-slideOutUp {
+  animation: slideOutUp $duration-md $ease-ease-in;
+}
+
+.animate-slideOutDown {
+  animation: slideOutDown $duration-md $ease-ease-in;
+}
+
+// ==================== ZOOM ANIMATIONS ====================
+.animate-zoomIn {
+  animation: zoomIn $duration-md $ease-ease-out;
+}
+
+.animate-zoomOut {
+  animation: zoomOut $duration-md $ease-ease-in;
+}
+
+.animate-zoomInDown {
+  animation: zoomInDown $duration-md $ease-ease-out;
+}
+
+.animate-zoomInUp {
+  animation: zoomInUp $duration-md $ease-ease-out;
+}
+
+.animate-zoomInLeft {
+  animation: zoomInLeft $duration-md $ease-ease-out;
+}
+
+.animate-zoomInRight {
+  animation: zoomInRight $duration-md $ease-ease-out;
+}
+
+// ==================== ROTATE ANIMATIONS ====================
+.animate-rotateIn {
+  animation: rotateIn $duration-md $ease-ease-out;
+}
+
+.animate-rotateOut {
+  animation: rotateOut $duration-md $ease-ease-in;
+}
+
+.animate-rotate {
+  animation: rotate $duration-lg $ease-linear infinite;
+}
+
+.animate-rotateClockwise {
+  animation: rotateClockwise $duration-lg $ease-linear infinite;
+}
+
+.animate-rotateCounterClockwise {
+  animation: rotateCounterClockwise $duration-lg $ease-linear infinite;
+}
+
+// ==================== SCALE ANIMATIONS ====================
+.animate-scaleUp {
+  animation: scaleUp $duration-sm $ease-ease-out;
+}
+
+.animate-scaleDown {
+  animation: scaleDown $duration-sm $ease-ease-in;
+}
+
+.animate-pulse {
+  animation: pulse $duration-md $ease-ease-in-out infinite;
+}
+
+// ==================== FLIP ANIMATIONS ====================
+.animate-flipInX {
+  animation: flipInX $duration-md $ease-ease-out;
+}
+
+.animate-flipInY {
+  animation: flipInY $duration-md $ease-ease-out;
+}
+
+.animate-flipOutX {
+  animation: flipOutX $duration-md $ease-ease-in;
+}
+
+.animate-flipOutY {
+  animation: flipOutY $duration-md $ease-ease-in;
+}
+
+// ==================== SHAKE ANIMATIONS ====================
+.animate-shake {
+  animation: shake $duration-sm $ease-ease-in-out;
+}
+
+.animate-shakeX {
+  animation: shakeX $duration-sm $ease-ease-in-out;
+}
+
+.animate-shakeY {
+  animation: shakeY $duration-sm $ease-ease-in-out;
+}
+
+// ==================== SWING ANIMATIONS ====================
+.animate-swing {
+  animation: swing $duration-md $ease-ease-in-out;
+  transform-origin: top center;
+}
+
+// ==================== HEARTBEAT ANIMATIONS ====================
+.animate-heartbeat {
+  animation: heartbeat $duration-md $ease-linear infinite;
+}
+
+// ==================== BLINK ANIMATIONS ====================
+.animate-blink {
+  animation: blink $duration-sm $ease-linear infinite;
+}
+
+.animate-blinkSlow {
+  animation: blinkSlow $duration-md $ease-linear infinite;
+}
+
+// ==================== GLOW ANIMATIONS ====================
+.animate-glow {
+  animation: glow $duration-md $ease-ease-in-out infinite;
+}
+
+.animate-glowText {
+  animation: glowText $duration-md $ease-ease-in-out infinite;
+}
+
+// ==================== WAVE ANIMATIONS ====================
+.animate-wave {
+  animation: wave $duration-md $ease-ease-in-out infinite;
+}
+
+// ==================== FLOAT ANIMATIONS ====================
+.animate-float {
+  animation: float $duration-lg $ease-ease-in-out infinite;
+}
+
+.animate-floatingLeft {
+  animation: floatingLeft $duration-lg $ease-ease-in-out infinite;
+}
+
+.animate-floatingRight {
+  animation: floatingRight $duration-lg $ease-ease-in-out infinite;
+}
+
+// ==================== SPECIAL ANIMATIONS ====================
+.animate-gradientShift {
+  animation: gradientShift $duration-xl $ease-linear infinite;
+}
+
+.animate-borderGlow {
+  animation: borderGlow $duration-md $ease-ease-in-out infinite;
+}
+
+.animate-backgroundShift {
+  animation: backgroundShift $duration-xl $ease-linear infinite;
+}
+
+.animate-typewriter {
+  animation: typewriter 4s steps(40, end);
+  border-right: 3px solid rgba(0, 0, 0, 0.7);
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.animate-cursor {
+  animation: cursor 1s infinite;
+  border-right: 3px solid rgba(0, 0, 0, 0.7);
+}
+
+.animate-tada {
+  animation: tada $duration-md $ease-ease-in-out;
+}
+
+.animate-jello {
+  animation: jello $duration-sm $ease-ease-in-out;
+}
+
+// ==================== ANIMATION PAUSED ====================
+.animate-paused {
+  animation-play-state: paused;
+}
+
+.animate-running {
+  animation-play-state: running;
+}
